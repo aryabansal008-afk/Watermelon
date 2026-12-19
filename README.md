@@ -1,6 +1,6 @@
 # Watermelon
 
-Watermelon is a project-scoped engineering memory that stores original public GitHub and Discourse records, reconstructs versioned decisions from cited evidence, links decisions to code, and provides PR analysis and grounded Q&A. Its intended product behavior is evidence first: weak support leads to abstention; a source record is not itself proof that an interpretation is correct.
+Watermelon is a project scoped engineering memory that stores original public GitHub and Discourse records, reconstructs versioned decisions from cited evidence, links decisions to code, and provides PR analysis and grounded Q&A. Its intended product behavior is evidence first: weak support leads to abstention; a source record is not itself proof that an interpretation is correct.
 
 This repository contains a working Next.js workspace, FastAPI service, Neon/PostgreSQL schema, RQ workers, GitHub/Discourse adapters, OpenRouter inference path, PR Intelligence and Alternative Explorer, and a separate blind PEP benchmark package. Provider and App behavior still needs live credentials for full production verification; see [verification status](docs/VERIFICATION.md).
 
